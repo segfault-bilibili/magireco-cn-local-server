@@ -267,6 +267,7 @@ export class fakeMagirecoProdRespHook implements hook {
                     body = this.fakePageApiJP(apiName, url);
                     statusCode = (body == null || body.length == 0) ? 404 : 200;
                 } else switch (apiName) {
+                    case "money/shop/list":
                     case "system/native/getDomainPath":
                     case "gameUser/cacheClear": {
                         body = `{"resultCode":"success"}`;
